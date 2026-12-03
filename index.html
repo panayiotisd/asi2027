@@ -38,16 +38,16 @@
 
   <style>
     :root{
-      --bg: #0b1220;
-      --panel: rgba(255,255,255,.07);
-      --panel2: rgba(255,255,255,.10);
-      --text: rgba(255,255,255,.92);
-      --muted: rgba(255,255,255,.72);
-      --muted2: rgba(255,255,255,.58);
-      --border: rgba(255,255,255,.14);
-      --accent: #7dd3fc;
-      --accent2: #a78bfa;
-      --shadow: 0 12px 30px rgba(0,0,0,.35);
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --panel2: #eef2f7;
+      --text: #192b43;
+      --muted: #37465a;
+      --muted2: #526175;
+      --border: #d6dfeb;
+      --accent: #075e9c;
+      --accent2: #7653b4;
+      --shadow: 0 12px 30px rgba(30,52,80,.09);
       --radius: 18px;
       --max: 1040px;
     }
@@ -57,9 +57,7 @@
     body{
       margin:0;
       font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(1200px 600px at 20% 0%, rgba(167,139,250,.25), transparent 60%),
-                  radial-gradient(900px 500px at 80% 10%, rgba(125,211,252,.22), transparent 55%),
-                  var(--bg);
+      background: var(--bg);
       color: var(--text);
       line-height: 1.55;
     }
@@ -74,22 +72,27 @@
       overflow: hidden;
       border-bottom: 1px solid var(--border);
     }
-    /* Gradient background until a Hanoi banner image is selected. */
+    /* Flat background matching the page. */
     .hero::before{
       content:"";
-      position:absolute; inset:-2px;
-      background:
-        linear-gradient(180deg, rgba(11,18,32,.35), rgba(11,18,32,.92)),
-        radial-gradient(1000px 500px at 30% 20%, rgba(125,211,252,.22), transparent 60%),
-        radial-gradient(900px 500px at 70% 10%, rgba(167,139,250,.22), transparent 60%),
-        var(--bg);
-      filter: saturate(1.05) contrast(1.05);
-      transform: scale(1.02);
+      position:absolute;
+      inset:0;
+      background-color: var(--bg);
+      background-image: url("./Images/asi-banner.png");
+      background-repeat: no-repeat;
+      background-position: right 24px center;
+      background-size: auto 90%;
+      pointer-events: none;
+    }
+    @media (max-width: 1350px){
+      .hero::before{
+        background-image: none;
+      }
     }
     .hero::after{
       content:"";
       position:absolute; inset:0;
-      background: linear-gradient(90deg, rgba(11,18,32,.72), rgba(11,18,32,.20));
+      background: none;
       pointer-events: none;
     }
     .wrap{
@@ -123,9 +126,9 @@
       padding: 8px 12px;
       border: 1px solid var(--border);
       border-radius: 999px;
-      background: rgba(255,255,255,.06);
+      background: #ffffff;
       backdrop-filter: blur(8px);
-      box-shadow: 0 8px 18px rgba(0,0,0,.18);
+      box-shadow: 0 8px 18px rgba(30,52,80,.07);
       color: var(--muted);
       font-weight: 550;
       font-size: 14px;
@@ -133,8 +136,8 @@
     .dot{
       width: 8px; height: 8px;
       border-radius: 999px;
-      background: linear-gradient(135deg, var(--accent), var(--accent2));
-      box-shadow: 0 0 0 4px rgba(125,211,252,.12);
+      background: var(--accent);
+      box-shadow: 0 0 0 4px rgba(7,94,156,.12);
     }
 
     /* Sticky nav */
@@ -143,7 +146,7 @@
       top: 0;
       z-index: 20;
       border-bottom: 1px solid var(--border);
-      background: rgba(11,18,32,.72);
+      background: rgba(255,255,255,.94);
       backdrop-filter: blur(10px);
     }
     .nav-inner{
@@ -164,8 +167,8 @@
     .logo{
       width: 28px; height: 28px;
       border-radius: 10px;
-      background: linear-gradient(135deg, var(--accent), var(--accent2));
-      box-shadow: 0 10px 18px rgba(0,0,0,.22);
+      background: var(--accent);
+      box-shadow: 0 10px 18px rgba(30,52,80,.10);
     }
     .links{
       display:flex;
@@ -185,24 +188,24 @@
     }
     .links a:hover{
       color: var(--text);
-      border-color: rgba(255,255,255,.12);
-      background: rgba(255,255,255,.06);
+      border-color: #dbe3ee;
+      background: #ffffff;
     }
     .links a.active{
       color: var(--text);
-      border-color: rgba(125,211,252,.35);
-      background: rgba(125,211,252,.10);
+      border-color: rgba(7,94,156,.35);
+      background: #e7f1fb;
     }
     .cta{
       padding: 8px 12px !important;
-      border: 1px solid rgba(125,211,252,.38) !important;
-      background: rgba(125,211,252,.10) !important;
+      border: 1px solid rgba(7,94,156,.38) !important;
+      background: #e7f1fb !important;
       color: var(--text) !important;
     }
     .burger{
       display:none;
       border: 1px solid var(--border);
-      background: rgba(255,255,255,.06);
+      background: #ffffff;
       color: var(--text);
       border-radius: 12px;
       padding: 10px 12px;
@@ -227,7 +230,7 @@
     p{ margin: 0 0 12px; color: var(--muted); }
     .card{
       border: 1px solid var(--border);
-      background: rgba(255,255,255,.06);
+      background: #ffffff;
       border-radius: var(--radius);
       padding: 18px;
       box-shadow: var(--shadow);
@@ -255,14 +258,14 @@
       padding: 14px;
       border-radius: var(--radius);
       border: 1px solid var(--border);
-      background: rgba(255,255,255,.06);
+      background: #ffffff;
     }
     .avatar{
       width: 72px; height: 72px;
       border-radius: 18px;
       object-fit: cover;
-      border: 1px solid rgba(255,255,255,.20);
-      background: rgba(255,255,255,.10);
+      border: 1px solid #d6dfeb;
+      background: #eef2f7;
       flex: 0 0 auto;
     }
     .person h4{
@@ -280,7 +283,7 @@
     /* Footer note */
     .foot{
       margin-top: 16px;
-      color: rgba(255,255,255,.52);
+      color: #59697c;
       font-size: 13px;
     }
 
@@ -308,12 +311,12 @@
       height: 44px;
       border-radius: 14px;
       border: 1px solid var(--border);
-      background: rgba(11,18,32,.75);
+      background: rgba(255,255,255,.96);
       color: var(--text);
       font-size: 20px;
       font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 10px 25px rgba(0,0,0,.35);
+      box-shadow: 0 10px 25px rgba(30,52,80,.09);
       backdrop-filter: blur(10px);
       opacity: 0;
       pointer-events: none;
@@ -323,8 +326,8 @@
     }
 
     #backToTop:hover{
-      background: rgba(125,211,252,.15);
-      border-color: rgba(125,211,252,.4);
+      background: #e7f1fb;
+      border-color: rgba(7,94,156,.40);
     }
 
     #backToTop.show{
@@ -347,7 +350,7 @@
       transform: translateY(-6px);
       overflow: hidden;
       transition: max-height .35s ease, opacity .25s ease, transform .35s ease;
-      border-bottom: 1px solid rgba(255,255,255,.10);
+      border-bottom: 1px solid var(--border);
     }
 
     .nav-title{
@@ -355,7 +358,7 @@
       font-weight: 750;
       letter-spacing: -0.02em;
       font-size: 16px;
-      color: rgba(255,255,255,.92);
+      color: #192b43;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -374,7 +377,7 @@
       height: 88px;              /* BIGGER than menu bar */
       width: auto;
       transform-origin: right bottom;
-      filter: drop-shadow(0 10px 20px rgba(0,0,0,.40));
+      filter: drop-shadow(0 10px 20px rgba(30,52,80,.12));
       transition: height .45s ease, transform .45s ease, opacity .35s ease;
       opacity: .95;
       pointer-events: none;      /* prevents blocking clicks near it */
@@ -421,8 +424,8 @@
     }
 
     .person.expanded{
-      background: rgba(255,255,255,.08);
-      box-shadow: 0 16px 40px rgba(0,0,0,.45);
+      background: #ffffff;
+      box-shadow: 0 16px 40px rgba(30,52,80,.14);
     }
 
     /* Button */
@@ -475,31 +478,31 @@
 
     .glance-item{
       grid-column: span 6;
-      border: 1px solid rgba(255,255,255,.12);
-      background: rgba(255,255,255,.04);
+      border: 1px solid #dbe3ee;
+      background: #f4f7fb;
       border-radius: 14px;
       padding: 12px 12px;
     }
 
     .glance-k{
-      color: rgba(255,255,255,.62);
+      color: #526175;
       font-weight: 650;
       font-size: 13px;
       margin-bottom: 4px;
     }
 
     .glance-v{
-      color: rgba(255,255,255,.88);
+      color: #25364c;
       font-weight: 550;
     }
 
     .dates{
       margin: 0;
       padding-left: 18px;
-      color: rgba(255,255,255,.72);
+      color: #37465a;
     }
     .dates li{ margin: 4px 0; }
-    .dates span{ color: rgba(255,255,255,.60); }
+    .dates span{ color: #526175; }
 
     .cfp-cats{
       display: grid;
@@ -510,8 +513,8 @@
 
     .cfp-cat{
       grid-column: span 6;
-      border: 1px solid rgba(255,255,255,.12);
-      background: rgba(255,255,255,.04);
+      border: 1px solid #dbe3ee;
+      background: #f4f7fb;
       border-radius: 14px;
       padding: 12px 12px;
     }
@@ -524,7 +527,7 @@
     .cfp-cat p{
       margin: 0;
       font-size: 14px;
-      color: rgba(255,255,255,.72);
+      color: #37465a;
     }
 
     .topic-grid{
@@ -533,7 +536,7 @@
       gap: 8px 16px;
       margin: 10px 0 0;
       padding-left: 18px;
-      color: rgba(255,255,255,.72);
+      color: #37465a;
     }
 
     @media (max-width: 860px){
@@ -607,7 +610,7 @@
 
         <!-- AAMAS logo (stays at bottom-right of the menu row) -->
         <img
-          src="https://warwick.ac.uk/fac/sci/dcs/aamas2027/aamas27-logo-small.jpg"
+          src="./Images/AAMAS 2027 Hanoi Logo.png"
           alt="AAMAS 2027 Logo"
           class="aamas-logo"
           id="aamasLogo"
