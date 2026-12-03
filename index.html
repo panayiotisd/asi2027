@@ -16,19 +16,19 @@
   <!-- Replace the content tag with appropriate information -->
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="The 8th International Workshop on Agents for Societal Impact (ASI)"/>
-  <meta property="og:description" content="The 8th International Workshop on Agents for Societal Impact (ASI) in conjunction with the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027) in 25 May 2027 in Hanoi, Vietnam."/>
+  <meta property="og:description" content="The 8th International Workshop on Agents for Societal Impact (ASI) in conjunction with the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027) on 3 or 4 May 2027 (date to be confirmed) in Hanoi, Vietnam."/>
   <meta property="og:url" content="https://panosd.eu/asi2027/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="https://warwick.ac.uk/fac/sci/dcs/aamas2027/wp-content/uploads/2023/01/paphos-port-1.jpg"/>
-  <meta property="og:image:width" content="800"/>
-  <meta property="og:image:height" content="400"/>
+  <!-- Official conference logo until a dedicated social banner is available. -->
+  <meta property="og:image" content="https://warwick.ac.uk/fac/sci/dcs/aamas2027/aamas27-logo-small.jpg"/>
+  <meta property="og:image:width" content="307"/>
+  <meta property="og:image:height" content="166"/>
 
 
   <meta name="twitter:title" content="The 8th International Workshop on Agents for Societal Impact (ASI)">
-  <meta name="twitter:description" content="The 8th International Workshop on Agents for Societal Impact (ASI) in conjunction with the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027) in 25 May 2027 in Hanoi, Vietnam.">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="https://warwick.ac.uk/fac/sci/dcs/aamas2027/wp-content/uploads/2023/01/paphos-port-1.jpg">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:description" content="The 8th International Workshop on Agents for Societal Impact (ASI) in conjunction with the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027) on 3 or 4 May 2027 (date to be confirmed) in Hanoi, Vietnam.">
+  <!-- Official conference logo until a dedicated social banner is available. -->
+  <meta name="twitter:image" content="https://warwick.ac.uk/fac/sci/dcs/aamas2027/aamas27-logo-small.jpg">
+  <meta name="twitter:card" content="summary">
   
   <!-- Keywords for your paper to be indexed by-->
   <meta name="keywords" content="Agents for Societal Impact, ASI, Workshop, Autonomous Agents for Social Good, AASG, 2027, AAMAS, Social Good, Societal Impact, Societal Challenges, MAS, Multi-agent Systems, Intelligent Agents, Agentic AI, AI, ML, LLM, NGOs">
@@ -74,7 +74,7 @@
       overflow: hidden;
       border-bottom: 1px solid var(--border);
     }
-    /* Use a photo-like background without hotlinking; swap this URL if desired */
+    /* Gradient background until a Hanoi banner image is selected. */
     .hero::before{
       content:"";
       position:absolute; inset:-2px;
@@ -82,8 +82,7 @@
         linear-gradient(180deg, rgba(11,18,32,.35), rgba(11,18,32,.92)),
         radial-gradient(1000px 500px at 30% 20%, rgba(125,211,252,.22), transparent 60%),
         radial-gradient(900px 500px at 70% 10%, rgba(167,139,250,.22), transparent 60%),
-        url("https://warwick.ac.uk/fac/sci/dcs/aamas2027/wp-content/uploads/2023/01/paphos-port-1.jpg?auto=compress&cs=tinysrgb&w=1600")
-        center/cover no-repeat;
+        var(--bg);
       filter: saturate(1.05) contrast(1.05);
       transform: scale(1.02);
     }
@@ -576,7 +575,7 @@
       <p class="subtitle">The 8th International Workshop on</p>
       <h1 class="title">Agents for Societal Impact (ASI)</h1>
       <p class="subtitle">
-        <strong>Hanoi, Vietnam.</strong> &nbsp; <strong>25 May 2027</strong>.<br>In conjunction with the <strong><a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/" target="_blank" rel="noreferrer">26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS)</a></strong>
+        <strong>Hanoi, Vietnam.</strong> &nbsp; <strong>3 or 4 May 2027 (TBC)</strong>.<br>In conjunction with the <strong><a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/" target="_blank" rel="noreferrer">26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS)</a></strong>
       </p>
     </div>
   </header>
@@ -601,14 +600,14 @@
           <a href="#programme" data-spy>Programme</a>
           <a href="#accepted-papers" data-spy>Accepted Papers</a>
           <a href="#organisers" data-spy>Organisers</a>
-          <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/registration/" target="_blank" rel="noreferrer">Registration</a>
-          <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/venue/" target="_blank" rel="noreferrer">Venue</a>
+          <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/attendance/" target="_blank" rel="noreferrer">Registration</a>
+          <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/attendance/venue/" target="_blank" rel="noreferrer">Venue</a>
           <!-- <a href="#ack" data-spy>Acknowledgements</a> -->
         </div>
 
         <!-- AAMAS logo (stays at bottom-right of the menu row) -->
         <img
-          src="https://warwick.ac.uk/fac/sci/dcs/aamas2027/wp-content/uploads/2025/12/LOGO_25YEARS_AAMAS-2027.png"
+          src="https://warwick.ac.uk/fac/sci/dcs/aamas2027/aamas27-logo-small.jpg"
           alt="AAMAS 2027 Logo"
           class="aamas-logo"
           id="aamasLogo"
@@ -624,7 +623,7 @@
         <h2>About</h2>
         <div class="card">
           <p>
-            The <span style="color:var(--text); font-weight:650;">8th International Workshop on Agents for Societal Impact (formerly Autonomous Agents for Social Good)</span> will be held in conjunction with the <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/" target="_blank" rel="noreferrer">26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)</a> in 25 May 2027 in Hanoi, Vietnam.
+            The <span style="color:var(--text); font-weight:650;">8th International Workshop on Agents for Societal Impact (formerly Autonomous Agents for Social Good)</span> will be held in conjunction with the <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/" target="_blank" rel="noreferrer">26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)</a> on 3 or 4 May 2027 (date to be confirmed) in Hanoi, Vietnam.
           </p>
           <p>
             This workshop focuses on the design, analysis, and deployment of intelligent agents that contribute positively to society. As AI agents become increasingly autonomous and embedded in real-world systems, it is critical to ensure that their behavior aligns with human values and societal goals, rather than optimizing narrowly defined technical objectives. The workshop provides a forum to discuss how agent-based technologies can be responsibly applied to real-world societal systems, including (but not limited to):</p>
@@ -667,13 +666,14 @@
             <div class="glance-item">
               <div class="glance-k">Submission site</div>
               <div class="glance-v">
-                <a href="https://openreview.net/" target="_blank" rel="noreferrer">OpenReview</a>
+                To be announced
+                <!-- Add the ASI 2027 submission URL once the workshop submission site is configured. -->
               </div>
             </div>
 
             <div class="glance-item">
               <div class="glance-k">Format</div>
-              <div class="glance-v"><a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/wp-content/uploads/2025/06/AAMAS-2027-Formatting-Instructions-pre-CR.zip" target="_blank" rel="noreferrer">AAMAS</a> (single-blind)</div>
+              <div class="glance-v"><a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/aamas_2027_template.zip" target="_blank" rel="noreferrer">AAMAS</a> (single-blind)</div>
               <div class="glance-v">6-8 pages for research papers</div>
               <div class="glance-v">4 pages for position papers</div>
             </div>
@@ -690,7 +690,8 @@
                   <li><span>Submission deadline:</span> <span style="color:var(--text); font-weight:650;">Jan 24, 2027</span></li>
                   <li><span>Notification:</span> <span style="color:var(--text); font-weight:650;">Feb 28, 2027</span></li>
                   <!-- <li><span><a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/registration/" target="_blank" rel="noreferrer">Registration</a> deadline:</span> <span style="color:var(--text); font-weight:650;">Early (up to 31 Mar 2027), Late (01 Apr – 29 May 2027)</span></li> -->
-                  <li><span>Workshop date:</span> <span style="color:var(--text); font-weight:650;">May 3 or 4, 2027</span></li>
+                  <!-- <li><span><a href="??????" target="_blank" rel="noreferrer">Registration</a> deadline:</span> <span style="color:var(--text); font-weight:650;">Early (up to 31 Mar 2027), Late (01 Apr – 29 May 2027)</span></li> -->
+                  <li><span>Workshop date:</span> <span style="color:var(--text); font-weight:650;">May 3 or 4, 2027 (TBC)</span></li>
                 </ul>
               </div>
             </div>
@@ -715,8 +716,12 @@
             The submitted papers will be assessed based on their novelty, technical quality, potential impact, and clarity of writing. Collaboration with NGOs and society stakeholders that have first-hand knowledge of the topic will be especially appreciated.
           </p>
 
+          <p>
+            <strong>For each accepted paper, at least one author must register for the workshop, attend in person, and present the paper.</strong>
+          </p>
+
           <p style="margin-bottom:0;">
-            Please note that at least one author must register for the workshop and attend in person. This workshop has no archival proceedings, and the accepted papers are allowed to be submitted to other conference venues. Accepted submissions will have the option of being posted online on the workshop website. For authors who do not wish their papers to be posted online, please inform the organizers. We also welcome papers accepted at other venues to facilitate discussion.
+            This workshop has no archival proceedings, and the accepted papers are allowed to be submitted to other conference venues. Accepted submissions will have the option of being posted online on the workshop website. For authors who do not wish their papers to be posted online, please inform the organizers. We also welcome papers accepted at other venues to facilitate discussion.
           </p>
         </div>
       </section>
@@ -761,6 +766,20 @@
         </div>
       </section>
 
+
+      <section id="programme">
+        <h2>Programme</h2>
+        <div class="card">
+          <p style="margin-bottom:0;">To be announced.</p>
+        </div>
+      </section>
+
+      <section id="accepted-papers">
+        <h2>Accepted Papers</h2>
+        <div class="card">
+          <p style="margin-bottom:0;">To be announced after the paper notification deadline.</p>
+        </div>
+      </section>
 
       <section id="organisers">
         <h2>Organising Committee</h2>
@@ -811,7 +830,7 @@
         </div> -->
 
         <div class="foot">
-          Webpage created with ChatGPT.
+          Webpage created with ChatGPT
         </div>
       </section>
     </div>
