@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" type="image/svg+xml" href="./Images/favicon.svg">
-  <title>Agents for Societal Impact (ASI)</title>
+  <title>Agents for Societal Impact (ASI) 2027 at AAMAS</title>
   <meta name="description" content="The 8th International Workshop on Agents for Societal Impact (ASI)"/>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" rel="stylesheet">
 
   <link rel="canonical" href="https://panosd.eu/asi2027/">
   <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
@@ -313,16 +313,25 @@
     /* Responsive */
     @media (max-width: 860px){
       .person{ grid-column: span 12; }
-      .burger{ display:inline-flex; align-items:center; gap:8px; }
+    }
+
+    @media (max-width: 900px){
+      .burger{
+        display:inline-flex;
+        align-items:center;
+        gap:8px;
+        order: 1;
+      }
       .links{
         display:none;
-        width: 100%;
-        justify-content: flex-start;
-        padding: 6px 0 8px;
+        width:100%;
+        justify-content:flex-start;
+        padding:6px 0 8px;
+        order:3;
       }
       .links.open{ display:flex; }
       .nav-inner{
-        flex-wrap: wrap;
+        flex-wrap:wrap;
       }
     }
 
@@ -432,12 +441,18 @@
     /* On small screens, keep layout sane */
     @media (max-width: 900px){
       .aamas-logo{
-        height: 64px;            /* still larger, but not ridiculous on mobile */
-        bottom: 8px;
+        position: relative;
+        right: auto;
+        bottom: auto;
+        height: 48px;
+        order: 2;
+        margin-left: auto;
       }
+
       .nav.scrolled .aamas-logo{
         height: 28px;
       }
+
       #navlinks{ padding-right: 0; }
       .nav:not(.scrolled) #navlinks{ padding-right: 0; }
     }
@@ -661,7 +676,7 @@
             The workshop welcomes both foundational and applied research, spanning established areas of multi-agent systems and emerging paradigms in agentic AI. Our goal is to bring together researchers, practitioners, and societal stakeholders to advance the development of intelligent agents that address real-world challenges and contribute positively to society. The workshop provides a forum to discuss how agent-based technologies can be responsibly applied to real-world societal systems, including (but not limited to):</p>
 
             <h3 style="margin-top:0;">Topics of Interest</h3>
-            <ul class="topics-list">
+            <ul class="topics-grid">
               <li> Public health and healthcare </li>
               <li> Education </li>
               <li> Climate, sustainability, conservation  </li>
@@ -736,7 +751,7 @@
 
           <h3 style="margin-top:0;">Detailed Information</h3>
           <p>
-            We invite papers (work-in-progress, or published works with interesting novelty) in two categories:
+            We invite the following types of contributions:
           </p>
 
           <p>
@@ -748,11 +763,11 @@
           </p>
 
           <p>
-            3. <strong>PhD student thesis pitches.</strong> We invite PhD students working on topics related to the workshop to present their thesis research and its potential societal impact. Interested students should submit an 1-page description of their research and its connection to the workshop themes. Depending on the level of interest and available time, contributions will take the form of short (up to 5-minute) single-slide presentations or posters.
+            3. <strong>PhD student thesis pitches.</strong> We invite PhD students working on topics related to the workshop to present their thesis research and its potential societal impact. Interested students should submit a 1-page description of their research and its connection to the workshop themes. Depending on the level of interest and available time, contributions will take the form of short (up to 5-minute) single-slide presentations or posters.
           </p>
 
           <p>
-            The submitted papers will be assessed based on their novelty, technical quality, potential impact, and clarity of writing. Collaboration with NGOs and society stakeholders that have first-hand knowledge of the topic will be especially appreciated.
+            The submitted papers will be assessed based on their novelty, technical quality, potential impact, and clarity of writing. Collaboration with NGOs and societal stakeholders that have first-hand knowledge of the topic will be especially appreciated. Accepted papers will be presented at the workshop either as research talks or posters.
           </p>
 
           <p>
